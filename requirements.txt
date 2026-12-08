@@ -1,0 +1,6 @@
+# PyTorch wird von setup_windows.bat / setup_linux.sh mit passender CUDA-Version installiert
+# (RTX 50xx / Blackwell: CUDA 12.8 oder neuer). Manuell z. B.:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.7
+numpy>=1.24
+pygame-ce>=2.5

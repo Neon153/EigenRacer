@@ -1,0 +1,11 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Trainierte Modelle bleiben lokal
+modelle/*
+!modelle/.gitkeep
+
+# persönliche Rundenrekorde
+rekorde.json
